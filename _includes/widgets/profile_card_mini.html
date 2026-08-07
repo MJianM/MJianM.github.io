@@ -34,13 +34,15 @@
                     </div>
                 </div>
 
-                <div class="row small">
-                    <div class="col text-center">
-                        <a class="email-text" href="mailto:{{ site.data.profile.email | encode_email }}">
-                            {{ site.data.profile.email | replace: "@", "(at)" }}
-                        </a>
+                {% if site.data.profile.email != "" %}
+                    <div class="row small">
+                        <div class="col text-center">
+                            <a class="email-text" href="mailto:{{ site.data.profile.email | encode_email }}">
+                                {{ site.data.profile.email | replace: "@", "(at)" }}
+                            </a>
+                        </div>
                     </div>
-                </div>
+                {% endif %}
 
                 <div class="row pt-2">
                     <div class="col text-center h4">
