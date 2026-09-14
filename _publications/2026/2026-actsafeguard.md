@@ -14,8 +14,8 @@ authors:
   - Yang Zhang
   - Yiheng Li
   - Yue Gao
-# links:
-#   Paper: https://arxiv.org/abs/2606.13400
-#   PDF: https://arxiv.org/pdf/2606.13400
+links:
+  Paper: https://arxiv.org/abs/2609.11697
+  # PDF: https://arxiv.org/pdf/2609.11697
 #   Code: https://github.com/MJianM/PolyFlow
 ---

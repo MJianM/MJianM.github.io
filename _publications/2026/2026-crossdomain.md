@@ -16,7 +16,6 @@ abstract: >-
 authors:
   - Jianming Ma
   - Weijun Chen
-  - Amirali Fakhari
 
 # links:
 #   Paper: https://arxiv.org/abs/2606.13400
